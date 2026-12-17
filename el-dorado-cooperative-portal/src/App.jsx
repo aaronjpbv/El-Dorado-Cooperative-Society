@@ -1053,7 +1053,7 @@ function App() {
                 <div className="upload-area full-width">
                   <span>◇</span>
                   <h3>Identification Document</h3>
-                  <p>
+                  <p> 
                     Secure document upload will be enabled
                     when the Laravel backend is implemented.
                   </p>
